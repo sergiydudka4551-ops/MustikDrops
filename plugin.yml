@@ -1,0 +1,12 @@
+name: MustikDrops
+version: '1.0'
+main: me.mustik.MustikDrops
+api-version: '1.21.11'
+commands:
+  mustik:
+    description: Управление мистиками
+    usage: "/mustik create <название> <время> | edit | delete | spawn | list"
+    permission: mustik.admin
+permissions:
+  mustik.admin:
+    default: op
