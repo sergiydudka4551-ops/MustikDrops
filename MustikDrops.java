@@ -32,7 +32,7 @@ import java.util.concurrent.ThreadLocalRandom;
 public class MustikDrops extends JavaPlugin implements Listener {
 
     private static final int SIZE = 27;
-    private static final double CHANCE = 0.25;
+    private static final double CHANCE = 0.5;
     private final Map<String, Mystic> mystics = new LinkedHashMap<>();
 
     private static class Mystic {
